@@ -1,0 +1,72 @@
+======================================================================
+Multi-Agent Reinforcement Learning: Hide and Seek
+Algorithm Comparison: PPO vs A2C
+======================================================================
+
+Configuration:
+  Device: cuda
+  Training steps: 2,000,000
+  Parallel environments: 4
+  Evaluation episodes: 20
+
+======================================================================
+Experiment 1: PPO Seekers vs A2C Hiders
+======================================================================
+
+Training PPO for adversary...
+Training completed in 74.6 minutes
+
+Training A2C for agent...
+Training completed in 54.9 minutes
+
+Evaluating models over 20 episodes...
+
+======================================================================
+Experiment 2: A2C Seekers vs PPO Hiders
+======================================================================
+
+Training A2C for adversary...
+Training completed in 54.9 minutes
+
+Training PPO for agent...
+Training completed in 74.9 minutes
+
+Evaluating models over 20 episodes...
+
+======================================================================
+FINAL RESULTS
+======================================================================
+
+Experiment 1: PPO Seekers vs A2C Hiders
+----------------------------------------------------------------------
+  PPO Seeker training time: 74.6 minutes
+  A2C Hider training time:  54.9 minutes
+  Seeker reward: 70.50 +/- 144.48
+  Hider reward:  -1456.86 +/- 578.98
+  Seeker wins:   20/20
+
+Experiment 2: A2C Seekers vs PPO Hiders
+----------------------------------------------------------------------
+  A2C Seeker training time: 54.9 minutes
+  PPO Hider training time:  74.9 minutes
+  Seeker reward: 781.50 +/- 327.53
+  Hider reward:  -1550.87 +/- 679.82
+  Seeker wins:   20/20
+
+======================================================================
+ALGORITHM COMPARISON
+======================================================================
+
+PPO Performance:
+  As Seeker: 70.50 reward
+  As Hider:  -1550.87 reward
+  Training time: 149.5 minutes
+
+A2C Performance:
+  As Seeker: 781.50 reward
+  As Hider:  -1456.86 reward
+  Training time: 109.8 minutes
+
+======================================================================
+Comparison complete
+======================================================================
